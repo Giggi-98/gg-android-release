@@ -1,8 +1,8 @@
 {
-    "id":  "msg_202605112324",
-    "message":  "Intercom Attivo! 📡 Controlliamo le news ogni 5 minuti.",
-    "type":  "info",
+    "id":  "aggiorna_obbligatorio_202612061",
+    "message":  "⚠️ Stai usando una versione vecchia di Byu: MangaWorld e altre fonti non funzionano più. Aggiorna subito all'ultima versione dal pulsante qui sotto.",
+    "type":  "warning",
     "active":  true,
-    "action_text":  "SCOPRI",
-    "action_url":  "https://github.com/Giggi-98/Mangay"
+    "action_text":  "AGGIORNA ORA",
+    "action_url":  "https://github.com/Giggi-98/gg-android-release/releases/latest"
 }
