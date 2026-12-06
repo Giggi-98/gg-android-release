@@ -1,8 +1,8 @@
 {
-    "id":  "aggiorna_obbligatorio_202612061",
-    "message":  "⚠️ Stai usando una versione vecchia di Byu: MangaWorld e altre fonti non funzionano più. Aggiorna subito all'ultima versione dal pulsante qui sotto.",
+    "id":  "verifica_versione_202612062",
+    "message":  "⚠️ Controlla la tua versione di Byu: molti di voi usano ancora una versione vecchia, su cui MangaWorld e altre fonti non funzionano. L'ultima è la 4.15.1. Vai in Impostazioni → «Controlla Aggiornamenti» e installa l'aggiornamento. Se non funziona, scarica il pacchetto dell'ultima versione dal link qui sotto.",
     "type":  "warning",
     "active":  true,
-    "action_text":  "AGGIORNA ORA",
+    "action_text":  "SCARICA L'ULTIMA VERSIONE",
     "action_url":  "https://github.com/Giggi-98/gg-android-release/releases/latest"
 }
